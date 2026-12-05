@@ -60,4 +60,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-ccs-25-paper-was-runner-up-for-the-best-social-impact-award-at-nyu-s-csaw-arc-out-of-over-a-hundred-papers",
           title: 'Our CCS ‘25 paper was runner up for the best social impact award...',
           description: "",
+          section: "News",},{id: "news-our-paper-on-lestrade-a-tool-framework-for-identifying-account-compromise-in-data-exports-was-conditionally-accepted-to-usenix-security-2027",
+          title: 'Our paper on LEStrADE, a tool/framework for identifying account compromise in data exports,...',
+          description: "",
           section: "News",},];
