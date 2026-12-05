@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper on LEStrADE, a tool/framework for identifying account compromise in data exports, was conditionally accepted to USENIX Security 2027!
+Our [paper on LEStrADE](/assets/pdf/lestrade_usenix_12042026.pdf), a tool/framework for identifying account compromise in data exports, was conditionally accepted to USENIX Security 2027!
